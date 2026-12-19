@@ -229234,7 +229234,7 @@
 {"behaviorID": 63020, "parameterID": "action", "value": 63021.0}
 {"behaviorID": 63020, "parameterID": "ignore_interrupts", "value": 1.0}
 {"behaviorID": 63019, "parameterID": "behavior 1", "value": 62763.0}
-{"behaviorID": 63029, "parameterID": "imagination", "value": -4.0}
+{"behaviorID": 63029, "parameterID": "imagination", "value": -2.0}
 {"behaviorID": 63028, "parameterID": "action", "value": 63029.0}
 {"behaviorID": 63019, "parameterID": "behavior 2", "value": 63028.0}
 {"behaviorID": 63032, "parameterID": "delay", "value": 0.25}
@@ -241276,7 +241276,7 @@
 {"behaviorID": 65679, "parameterID": "action", "value": 65680.0}
 {"behaviorID": 65679, "parameterID": "ignore_interrupts", "value": 1.0}
 {"behaviorID": 65678, "parameterID": "behavior 1", "value": 65679.0}
-{"behaviorID": 65689, "parameterID": "imagination", "value": -5.0}
+{"behaviorID": 65689, "parameterID": "imagination", "value": -4.0}
 {"behaviorID": 65688, "parameterID": "action", "value": 65689.0}
 {"behaviorID": 65678, "parameterID": "behavior 2", "value": 65688.0}
 {"behaviorID": 65690, "parameterID": "relative", "value": 1.0}
